@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery Card</title>
+</head>
+<body>
+  <div class="header">
+    <h1>Delicious Food Delivery</h1>
+    <p>Order your favorite meals from our curated selection of restaurant-quality dishes</p>
+  </div>
+
+  <div class="filter-container">
+    <button class="filter-btn active" onclick="filterRecipes('all')">All</button>
+    <button class="filter-btn" onclick="filterRecipes('appetizer')">Appetizer</button>
+    <button class="filter-btn" onclick="filterRecipes('mainCourse')">Main Course</button>
+    <button class="filter-btn" onclick="filterRecipes('desserts')">Desserts</button>
+  </div>
+
+  <div class="recipe-container">
+    <div class="recipe-card" data-category="appetizer">
+      <span class="category-label">Appetizer</span>
+      <img src="https://i.redd.it/ejw7kvthpno61.jpg" alt="Spaghetti Carbonara">
+      <div class="recipe-content">
+        <h3>Spaghetti Carbonara</h3>
+        <p>A classic Italian pasta made with eggs, cheese, pancetta, and pepper.</p>
+        <span class="price">$8.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="recipe-card" data-category="mainCourse">
+      <span class="category-label">Main Course</span>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFj2UgvYdCIMBARlFV_eViSf8rhGXb85I7bw&s" alt="Chicken curry">
+      <div class="recipe-content">
+        <h3chicken curry</h3>
+        <p>Rich and creamy curry made with tender chicken and aromatic spices.</p>
+        <span class="price">$18.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="recipe-card" data-category="desserts">
+      <span class="category-label">Dessert</span>
+      <img src="https://www.optifast-me.com/sites/default/files/2024-04/Asian%20Vegetable%20Stirfry.jpg">
+      <div class="recipe-content">
+        <h3>Veggie Stir Fry</h3>
+        <p>A healthy and colorful mix of vegetables stir-fried in soy sauce and garlic.</p>
+        <span class="price">$7.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+    
+    <div class="recipe-card" data-category="appetizer">
+      <span class="category-label">Appetizer</span>
+      <img src="https://www.reluctantgourmet.com/wp-content/uploads/2023/09/tomato-basil-mozzarella-d3-1024x1024.jpeg" alt="Caprese Salad">
+      <div class="recipe-content">
+        <h3>Caprese Salad</h3>
+        <p>Fresh mozzarella, tomatoes, and basil drizzled with olive oil and balsamic reduction.</p>
+        <span class="price">$9.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+    
+    <div class="recipe-card" data-category="mainCourse">
+      <span class="category-label">Main Course</span>
+      <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&h=400&q=80" alt="Pepperoni Pizza">
+      <div class="recipe-content">
+        <h3>Pepperoni Pizza</h3>
+        <p>Classic pizza with tomato sauce, mozzarella cheese, and pepperoni on a thin crust.</p>
+        <span class="price">$14.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+    
+    <div class="recipe-card" data-category="desserts">
+      <span class="category-label">Dessert</span>
+      <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&h=400&q=80" alt="Chocolate Chip Cookies">
+      <div class="recipe-content">
+        <h3>Chocolate Chip Cookies</h3>
+        <p>Warm, chewy chocolate chip cookies with a perfect balance of sweet and salty flavors.</p>
+        <span class="price">$5.99</span>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 Food Delivery Service. All rights reserved.</p>
+  </div>
